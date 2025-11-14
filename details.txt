@@ -1,0 +1,24 @@
+*Lab Details*
+
+1. EC2 Instance Setup
+Launched a Free Tier EC2 instance
+
+2. CloudWatch Metrics
+Opened CloudWatch → Metrics →All Metrics 
+Monitored CPU Utilization for EC2
+
+3. Created CloudWatch Alarm
+Created an alarm for EC2 CPU Utilization
+Threshold: >50% CPU for 1 minute
+Action: Send notification to SNS topic
+Alarm state tested during stress load
+
+4. Created SNS Topic for Alerts
+Topic Name: Demo 
+Protocol: Email
+Added email subscription
+Confirmed subscription via email link
+
+5. Received Alert Notification
+When CPU crossed 50%, alarm went to ALARM state
+Email alert successfully received
